@@ -61,15 +61,15 @@
 <img align="right" height="300" src="https://wakatime.com/share/@Tugamer89/b67c83a9-a9e8-4538-99b6-9009c4c54e12.svg" alt="WakaTime Chart" />
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C042%20hrs%2015%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C045%20hrs%2014%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-7%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.92%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.27%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 479.2 kB Used in GitHub's Storage 
+> 📦 479.3 kB Used in GitHub's Storage 
  > 
 > 🏆 3,407 Contributions in the Year 2026
  > 
@@ -82,21 +82,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                2160 commits        █████░░░░░░░░░░░░░░░░░░░░   19.67 % 
-🌆 Daytime                3271 commits        ███████░░░░░░░░░░░░░░░░░░   29.79 % 
-🌃 Evening                3310 commits        ████████░░░░░░░░░░░░░░░░░   30.14 % 
-🌙 Night                  2241 commits        █████░░░░░░░░░░░░░░░░░░░░   20.41 % 
+🌞 Morning                2164 commits        █████░░░░░░░░░░░░░░░░░░░░   19.53 % 
+🌆 Daytime                3297 commits        ███████░░░░░░░░░░░░░░░░░░   29.75 % 
+🌃 Evening                3366 commits        ████████░░░░░░░░░░░░░░░░░   30.38 % 
+🌙 Night                  2254 commits        █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   1856 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.90 % 
-Tuesday                  1554 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.15 % 
-Wednesday                1495 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
-Thursday                 1463 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.32 % 
-Friday                   1596 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.53 % 
-Saturday                 1336 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
-Sunday                   1682 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.32 % 
+Monday                   1886 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.02 % 
+Tuesday                  1560 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.08 % 
+Wednesday                1517 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.69 % 
+Thursday                 1470 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
+Friday                   1612 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.55 % 
+Saturday                 1343 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.12 % 
+Sunday                   1693 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.28 % 
 ```
 
 
@@ -106,22 +106,22 @@ Sunday                   1682 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/Rome
 
 💬 Programming Languages: 
-Markdown                 7 hrs 50 mins       ████████████████░░░░░░░░░   65.71 % 
-Python                   1 hr 56 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.33 % 
-Bash                     1 hr 26 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.07 % 
-INI                      39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
-Git Config               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
+Markdown                 8 hrs 33 mins       █████████████████░░░░░░░░   67.67 % 
+Python                   2 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
+Bash                     57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.60 % 
+INI                      37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
+Git Config               4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
 
 🔥 Editors: 
-VS Code                  11 hrs 56 mins      █████████████████████████   100.00 % 
+VS Code                  12 hrs 38 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-DC                       11 hrs 52 mins      █████████████████████████   99.42 % 
-Unknown Project          4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
+DC                       12 hrs 34 mins      █████████████████████████   99.46 % 
+Unknown Project          4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
 
 💻 Operating System: 
-WSL                      11 hrs 52 mins      █████████████████████████   99.42 % 
-Windows                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
+WSL                      12 hrs 34 mins      █████████████████████████   99.46 % 
+Windows                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -143,7 +143,7 @@ Agda                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 21:24:37 UTC
+ Last Updated on 17/12/2026 06:27:52 UTC
 <!--END_SECTION:waka-->
 
 ---
