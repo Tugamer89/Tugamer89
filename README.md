@@ -69,7 +69,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 479.4 kB Used in GitHub's Storage 
+> 📦 479.5 kB Used in GitHub's Storage 
  > 
 > 🏆 3,407 Contributions in the Year 2026
  > 
@@ -106,22 +106,20 @@ Sunday                   1825 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/Rome
 
 💬 Programming Languages: 
-Markdown                 8 hrs 33 mins       █████████████████░░░░░░░░   67.67 % 
-Python                   2 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
-Bash                     57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.60 % 
-INI                      37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
-Git Config               4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
+Markdown                 4 hrs 55 mins       ████████████████████░░░░░   80.53 % 
+Python                   36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
+Bash                     31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.51 % 
+Git Config               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
+Makefile                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
 
 🔥 Editors: 
-VS Code                  12 hrs 38 mins      █████████████████████████   100.00 % 
+VS Code                  6 hrs 6 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-DC                       12 hrs 34 mins      █████████████████████████   99.46 % 
-Unknown Project          4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+DC                       6 hrs 6 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-WSL                      12 hrs 34 mins      █████████████████████████   99.46 % 
-Windows                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+WSL                      6 hrs 6 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -143,7 +141,7 @@ Agda                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 22:28:28 UTC
+ Last Updated on 18/12/2026 05:50:46 UTC
 <!--END_SECTION:waka-->
 
 ---
