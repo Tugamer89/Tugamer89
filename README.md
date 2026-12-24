@@ -106,20 +106,16 @@ Sunday                   1731 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/Rome
 
 💬 Programming Languages: 
-Markdown                 2 hrs 28 mins       █████████████████████░░░░   82.66 % 
-Python                   27 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
-Git Config               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
-Makefile                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
-Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  2 hrs 59 mins       █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-DC                       2 hrs 59 mins       █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-WSL                      2 hrs 59 mins       █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
@@ -141,7 +137,7 @@ Agda                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 23/12/2026 23:28:42 UTC
+ Last Updated on 24/12/2026 06:38:21 UTC
 <!--END_SECTION:waka-->
 
 ---
