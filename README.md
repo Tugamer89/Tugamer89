@@ -61,7 +61,7 @@
 <img align="right" height="300" src="https://wakatime.com/share/@Tugamer89/b67c83a9-a9e8-4538-99b6-9009c4c54e12.svg" alt="WakaTime Chart" />
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C045%20hrs%2014%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C049%20hrs%2045%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-7%20mins-blue?style=flat)
 
@@ -106,16 +106,20 @@ Sunday                   1693 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/Rome
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Markdown                 2 hrs 39 mins       ██████████████░░░░░░░░░░░   57.59 % 
+Python                   1 hr 16 mins        ███████░░░░░░░░░░░░░░░░░░   27.60 % 
+Bash                     25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.29 % 
+Text                     8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.01 % 
+Other                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+VS Code                  4 hrs 36 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+DC-peer-review           4 hrs 36 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+WSL                      4 hrs 36 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -137,7 +141,7 @@ Agda                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 22:20:57 UTC
+ Last Updated on 27/12/2026 06:22:53 UTC
 <!--END_SECTION:waka-->
 
 ---
