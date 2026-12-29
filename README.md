@@ -61,7 +61,7 @@
 <img align="right" height="300" src="https://wakatime.com/share/@Tugamer89/b67c83a9-a9e8-4538-99b6-9009c4c54e12.svg" alt="WakaTime Chart" />
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C052%20hrs%2023%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C055%20hrs%2040%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-7%20mins-blue?style=flat)
 
@@ -69,7 +69,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 482.9 kB Used in GitHub's Storage 
+> 📦 483.0 kB Used in GitHub's Storage 
  > 
 > 🏆 3,415 Contributions in the Year 2026
  > 
@@ -106,20 +106,20 @@ Sunday                   1766 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/Rome
 
 💬 Programming Languages: 
-Markdown                 5 hrs 7 mins        ██████████████████░░░░░░░   70.80 % 
-Python                   1 hr 24 mins        █████░░░░░░░░░░░░░░░░░░░░   19.42 % 
-Bash                     27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
-Text                     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
-Other                    5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
+Markdown                 7 hrs 3 mins        █████████████████░░░░░░░░   67.08 % 
+Python                   2 hrs 43 mins       ██████░░░░░░░░░░░░░░░░░░░   25.85 % 
+Bash                     29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.60 % 
+Text                     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.37 % 
+Other                    5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.92 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 14 mins       █████████████████████████   100.00 % 
+VS Code                  10 hrs 31 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-DC-peer-review           7 hrs 14 mins       █████████████████████████   100.00 % 
+DC-peer-review           10 hrs 31 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-WSL                      7 hrs 14 mins       █████████████████████████   100.00 % 
+WSL                      10 hrs 31 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -141,7 +141,7 @@ Agda                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 28/12/2026 22:58:05 UTC
+ Last Updated on 29/12/2026 07:38:24 UTC
 <!--END_SECTION:waka-->
 
 ---
